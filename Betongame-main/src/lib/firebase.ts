@@ -3,7 +3,7 @@ import {getAnalytics, isSupported} from 'firebase/analytics';
 import {getDatabase, type Database} from 'firebase/database';
 
 const firebaseConfig = {
-  apiKey: 'AIzaSyAlX1ASvDrf5BBtaB72AUYqSoW34YvP_y4',
+  apiKey: 'AIzaSyDdXQlb1njMfqNuIFvQ_rxVePNHUPWHcmQ',
   authDomain: 'mrwan-dd795.firebaseapp.com',
   databaseURL: 'https://mrwan-dd795-default-rtdb.firebaseio.com',
   projectId: 'mrwan-dd795',
