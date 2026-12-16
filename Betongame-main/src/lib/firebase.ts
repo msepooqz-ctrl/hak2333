@@ -4,13 +4,13 @@ import {getDatabase, type Database} from 'firebase/database';
 
 const firebaseConfig = {
   apiKey: 'AIzaSyDdXQlb1njMfqNuIFvQ_rxVePNHUPWHcmQ',
-  authDomain: 'mrwan-dd795.firebaseapp.com',
-  databaseURL: 'https://mrwan-dd795-default-rtdb.firebaseio.com',
-  projectId: 'mrwan-dd795',
-  storageBucket: 'mrwan-dd795.firebasestorage.app',
-  messagingSenderId: '12538399995',
-  appId: '1:12538399995:web:4a7e6b40f611891fecb45e',
-  measurementId: 'G-KBTHXXDYBL',
+  authDomain: 'mafya-hake.firebaseapp.com',
+  databaseURL: 'https://mafya-hake-default-rtdb.firebaseio.com',
+  projectId: 'mafya-hake',
+  storageBucket: 'mafya-hake.firebasestorage.app',
+  messagingSenderId: '569481579716',
+  appId: '1:569481579716:web:1b8b7ceaece43536d44d91',
+  measurementId: 'G-VH5KW0HWB6',
 };
 
 export const firebaseApp: FirebaseApp =
